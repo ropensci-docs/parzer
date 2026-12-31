@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "75085cf6e84099338189616c9bb73ec63ad629ad",
+    "author": "AlbanSagouis <25483578+AlbanSagouis@users.noreply.github.com>",
+    "time": "2026-12-01T07:41:18Z",
+    "files": 22,
+    "merge": true,
+    "message": "Merge pull request #67 from ropensci/dev\n\nparzer 0.6.1: minus sign separated from the digits"
+  },
+  "repo": "https://github.com/ropensci/parzer",
+  "pkg": "parzer",
+  "time": "2026-12-31T08:43:10Z"
+}
